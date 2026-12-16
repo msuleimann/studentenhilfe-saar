@@ -1,0 +1,537 @@
+[
+  {
+    "category": "Informatik",
+    "courses": [
+      {
+        "title": "Informatik 1",
+        "code": "PIB-INF1",
+        "semester": 1,
+        "ects": 5,
+        "description": "Grundlagen der Informatik und algorithmisches Denken",
+        "materials": [
+          "Grundlegende Konzepte der Informatik",
+          "Algorithmen und Problemlösung",
+          "Datenrepräsentation und -verarbeitung",
+          "Grundlagen der Rechnerarchitektur"
+        ],
+        "tips": "Versuche, die theoretischen Konzepte mit praktischen Beispielen zu verbinden. Regelmäßiges Üben von Algorithmen hilft beim Verständnis."
+      },
+      {
+        "title": "Informatik 2",
+        "code": "PIB-INF2",
+        "semester": 2,
+        "ects": 5,
+        "description": "Fortgeschrittene Konzepte der Informatik und Datenstrukturen",
+        "materials": [
+          "Komplexe Datenstrukturen",
+          "Algorithmenanalyse",
+          "Grundlagen der Theoretischen Informatik",
+          "Formale Sprachen und Automaten"
+        ],
+        "tips": "Erstelle visuelle Darstellungen von Datenstrukturen und Algorithmen. Gruppenarbeit kann beim Verständnis komplexer Konzepte helfen."
+      },
+      {
+        "title": "Theoretische Informatik",
+        "code": "PIB-TI",
+        "semester": 3,
+        "ects": 5,
+        "description": "Formale Grundlagen der Informatik und Berechenbarkeitstheorie",
+        "materials": [
+          "Formale Sprachen und Grammatiken",
+          "Automatentheorie",
+          "Berechenbarkeit und Komplexität",
+          "Turingmaschinen und Entscheidbarkeit"
+        ],
+        "tips": "Arbeite regelmäßig mit Übungsaufgaben und versuche, die Konzepte zu visualisieren. Diskussionen mit Kommilitonen können helfen, komplexe Themen besser zu verstehen."
+      },
+      {
+        "title": "Datenbanken",
+        "code": "PIB-DB",
+        "semester": 3,
+        "ects": 5,
+        "description": "Grundlagen der Datenbanksysteme und SQL",
+        "materials": [
+          "Relationale Datenbanken",
+          "SQL-Abfragesprache",
+          "Datenbankdesign und Normalisierung",
+          "Transaktionen und Konsistenz"
+        ],
+        "tips": "Übe SQL-Abfragen regelmäßig und erstelle eigene kleine Datenbankprojekte. Die praktische Anwendung ist entscheidend für das Verständnis."
+      }
+    ]
+  },
+  {
+    "category": "Programmierung",
+    "courses": [
+      {
+        "title": "Programmierung 1",
+        "code": "PIB-PR1",
+        "semester": 1,
+        "ects": 8,
+        "description": "Einführung in die Programmierung und grundlegende Konzepte",
+        "materials": [
+          "Grundlegende Programmierkonzepte",
+          "Variablen und Datentypen",
+          "Kontrollstrukturen",
+          "Funktionen und Methoden",
+          "Objektorientierte Programmierung"
+        ],
+        "tips": "Programmieren lernt man nur durch Programmieren. Versuche, kleine Projekte zu erstellen und experimentiere mit dem Code."
+      },
+      {
+        "title": "Programmierung 2",
+        "code": "PIB-PR2",
+        "semester": 2,
+        "ects": 8,
+        "description": "Fortgeschrittene Programmierkonzepte und Softwareentwicklung",
+        "materials": [
+          "Objektorientierte Programmierung",
+          "Vererbung und Polymorphismus",
+          "Ausnahmebehandlung",
+          "Generische Programmierung",
+          "Entwurfsmuster"
+        ],
+        "tips": "Versuche, die gelernten Konzepte in eigenen Projekten anzuwenden. Code-Reviews mit Kommilitonen können helfen, den eigenen Programmierstil zu verbessern."
+      },
+      {
+        "title": "Programmierung 3",
+        "code": "PIB-PR3",
+        "semester": 3,
+        "ects": 5,
+        "description": "Fortgeschrittene Softwareentwicklung und Programmierparadigmen",
+        "materials": [
+          "Funktionale Programmierung",
+          "Nebenläufige Programmierung",
+          "Fortgeschrittene Entwurfsmuster",
+          "Softwarearchitektur",
+          "Testgetriebene Entwicklung"
+        ],
+        "tips": "Experimentiere mit verschiedenen Programmierparadigmen und versuche, die Stärken und Schwächen jedes Ansatzes zu verstehen."
+      },
+      {
+        "title": "Softwaretechnik",
+        "code": "PIB-SWT",
+        "semester": 3,
+        "ects": 5,
+        "description": "Methoden und Werkzeuge für die professionelle Softwareentwicklung",
+        "materials": [
+          "Softwareentwicklungsprozesse",
+          "Anforderungsanalyse",
+          "Softwaredesign und -architektur",
+          "Qualitätssicherung und Testing",
+          "Projektmanagement"
+        ],
+        "tips": "Arbeite in Gruppen an Softwareprojekten und wende die gelernten Methoden praktisch an. Die Zusammenarbeit ist ein wichtiger Aspekt der Softwareentwicklung."
+      }
+    ]
+  },
+  {
+    "category": "Mathematik",
+    "courses": [
+      {
+        "title": "Mathematik 1",
+        "code": "PIB-MA1",
+        "semester": 1,
+        "ects": 7,
+        "description": "Grundlagen der höheren Mathematik für Informatiker",
+        "materials": [
+          "Logik und Mengenlehre",
+          "Zahlentheorie",
+          "Lineare Algebra Grundlagen",
+          "Funktionen und Abbildungen",
+          "Differentialrechnung"
+        ],
+        "tips": "Regelmäßiges Üben ist entscheidend. Nutze Übungsgruppen und Tutorien, um Fragen zu klären und verschiedene Lösungsansätze kennenzulernen."
+      },
+      {
+        "title": "Mathematik 2",
+        "code": "PIB-MA2",
+        "semester": 2,
+        "ects": 5,
+        "description": "Fortgeschrittene mathematische Konzepte für Informatiker",
+        "materials": [
+          "Integralrechnung",
+          "Differentialgleichungen",
+          "Lineare Algebra (Matrizen, Vektorräume)",
+          "Eigenwerte und Eigenvektoren",
+          "Numerische Methoden"
+        ],
+        "tips": "Versuche, die mathematischen Konzepte mit informatischen Anwendungen zu verbinden. Dies hilft, die Relevanz zu erkennen und die Motivation zu steigern."
+      },
+      {
+        "title": "Mathematik 3",
+        "code": "PIB-MA3",
+        "semester": 3,
+        "ects": 5,
+        "description": "Diskrete Mathematik und Statistik für Informatiker",
+        "materials": [
+          "Kombinatorik",
+          "Graphentheorie",
+          "Wahrscheinlichkeitstheorie",
+          "Statistik",
+          "Stochastische Prozesse"
+        ],
+        "tips": "Erstelle Verbindungen zwischen diskreter Mathematik und algorithmischen Problemen. Die Anwendung in der Informatik macht viele Konzepte greifbarer."
+      }
+    ]
+  },
+  {
+    "category": "Systeme und Netze",
+    "courses": [
+      {
+        "title": "Betriebssystemeinführung",
+        "code": "PIB-BSE",
+        "semester": 1,
+        "ects": 3,
+        "description": "Grundlagen der Betriebssysteme und Systemnahe Programmierung",
+        "materials": [
+          "Betriebssystemarchitektur",
+          "Prozesse und Threads",
+          "Speicherverwaltung",
+          "Dateisysteme",
+          "Grundlegende Kommandozeilenbefehle"
+        ],
+        "tips": "Experimentiere mit verschiedenen Betriebssystemen und versuche, die theoretischen Konzepte mit praktischen Erfahrungen zu verbinden."
+      },
+      {
+        "title": "Betriebssysteme",
+        "code": "PIB-BS",
+        "semester": 4,
+        "ects": 5,
+        "description": "Fortgeschrittene Konzepte der Betriebssysteme und Systemnahe Programmierung",
+        "materials": [
+          "Prozesssynchronisation",
+          "Deadlocks",
+          "Speicherverwaltung und virtueller Speicher",
+          "I/O-Systeme",
+          "Sicherheit in Betriebssystemen"
+        ],
+        "tips": "Implementiere kleine Betriebssystemkomponenten, um die Konzepte besser zu verstehen. Praktische Übungen sind hier besonders wichtig."
+      },
+      {
+        "title": "Rechnerarchitektur",
+        "code": "PIB-RAR",
+        "semester": 2,
+        "ects": 5,
+        "description": "Aufbau und Funktionsweise von Computersystemen",
+        "materials": [
+          "Digitale Logik",
+          "Prozessorarchitektur",
+          "Befehlssatz und Assemblerprogrammierung",
+          "Speicherhierarchie",
+          "Ein- und Ausgabesysteme"
+        ],
+        "tips": "Versuche, die abstrakten Konzepte mit konkreten Beispielen zu verbinden. Simulatoren können helfen, die Funktionsweise von Prozessoren zu verstehen."
+      },
+      {
+        "title": "Rechnernetze",
+        "code": "PIB-RN",
+        "semester": 4,
+        "ects": 5,
+        "description": "Grundlagen der Computernetzwerke und Internetprotokolle",
+        "materials": [
+          "OSI-Referenzmodell und TCP/IP",
+          "Physikalische Übertragung",
+          "Lokale Netzwerke",
+          "Routing und Switching",
+          "Anwendungsprotokolle (HTTP, FTP, etc.)"
+        ],
+        "tips": "Nutze Netzwerk-Simulationstools und führe praktische Übungen durch. Die Konfiguration eines kleinen Netzwerks kann viel zum Verständnis beitragen."
+      },
+      {
+        "title": "Verteilte Systeme",
+        "code": "PIB-VS",
+        "semester": 5,
+        "ects": 5,
+        "description": "Konzepte und Technologien für verteilte Anwendungen",
+        "materials": [
+          "Architekturmodelle verteilter Systeme",
+          "Kommunikation in verteilten Systemen",
+          "Namens- und Verzeichnisdienste",
+          "Replikation und Konsistenz",
+          "Fehlertoleranz und Sicherheit"
+        ],
+        "tips": "Arbeite an Projekten, die verteilte Technologien einsetzen. Die praktische Erfahrung mit Konzepten wie Replikation und Konsistenz ist sehr wertvoll."
+      }
+    ]
+  },
+  {
+    "category": "Web und Sicherheit",
+    "courses": [
+      {
+        "title": "Grundlagen der Webentwicklung",
+        "code": "PIB-WEB",
+        "semester": 5,
+        "ects": 5,
+        "description": "Technologien und Methoden für moderne Webapplikationen",
+        "materials": [
+          "HTML5 und CSS3",
+          "JavaScript und DOM-Manipulation",
+          "Responsive Design",
+          "Frontend-Frameworks",
+          "Backend-Grundlagen und APIs"
+        ],
+        "tips": "Baue eigene Webprojekte und experimentiere mit verschiedenen Technologien. Online-Plattformen wie CodePen können dabei helfen, schnell Prototypen zu erstellen."
+      },
+      {
+        "title": "Security-Engineering",
+        "code": "PIB-SE",
+        "semester": 4,
+        "ects": 5,
+        "description": "Grundlagen der IT-Sicherheit und Kryptographie",
+        "materials": [
+          "Bedrohungsmodelle und Angriffsvektoren",
+          "Kryptographische Grundlagen",
+          "Authentifizierung und Autorisierung",
+          "Netzwerksicherheit",
+          "Sichere Softwareentwicklung"
+        ],
+        "tips": "Beschäftige dich mit aktuellen Sicherheitsvorfällen und analysiere, wie sie hätten verhindert werden können. Praktische Übungen in kontrollierten Umgebungen sind sehr lehrreich."
+      }
+    ]
+  },
+  {
+    "category": "Wirtschaft und Management",
+    "courses": [
+      {
+        "title": "Betriebswirtschaftslehre",
+        "code": "PIB-BWL",
+        "semester": 1,
+        "ects": 5,
+        "description": "Grundlagen der Betriebswirtschaft für Informatiker",
+        "materials": [
+          "Grundlagen der Unternehmensführung",
+          "Marketing und Vertrieb",
+          "Finanzierung und Investition",
+          "Rechnungswesen",
+          "Personalmanagement"
+        ],
+        "tips": "Versuche, die betriebswirtschaftlichen Konzepte mit informatischen Anwendungen zu verbinden. Case Studies können helfen, die praktische Relevanz zu erkennen."
+      },
+      {
+        "title": "Wirtschaftsinformatik",
+        "code": "PIB-WIN",
+        "semester": 2,
+        "ects": 5,
+        "description": "Schnittstelle zwischen Informatik und Betriebswirtschaft",
+        "materials": [
+          "Geschäftsprozessmodellierung",
+          "ERP-Systeme",
+          "Business Intelligence",
+          "IT-Service-Management",
+          "Digitale Transformation"
+        ],
+        "tips": "Suche nach praktischen Beispielen für den Einsatz von IT in Unternehmen. Die Verbindung von technischem Wissen und betriebswirtschaftlichem Verständnis ist ein wichtiger Erfolgsfaktor."
+      },
+      {
+        "title": "Projektmanagement",
+        "code": "PIB-PM",
+        "semester": 3,
+        "ects": 3,
+        "description": "Methoden und Werkzeuge für erfolgreiches Projektmanagement",
+        "materials": [
+          "Projektplanung und -steuerung",
+          "Agile Methoden (Scrum, Kanban)",
+          "Risikomanagement",
+          "Teamführung und Kommunikation",
+          "Projektdokumentation"
+        ],
+        "tips": "Wende die gelernten Methoden in eigenen Projekten an. Die praktische Erfahrung mit verschiedenen Projektmanagement-Ansätzen ist sehr wertvoll für deine berufliche Zukunft."
+      }
+    ]
+  },
+  {
+    "category": "Sprachen und Kommunikation",
+    "courses": [
+      {
+        "title": "Business Communication and Intercultural Competence",
+        "code": "PIB-EN1",
+        "semester": 1,
+        "ects": 2,
+        "description": "Grundlagen der geschäftlichen Kommunikation auf Englisch",
+        "materials": [
+          "Business Vocabulary",
+          "Written Communication",
+          "Intercultural Awareness",
+          "Meeting and Negotiation Skills",
+          "Professional Etiquette"
+        ],
+        "tips": "Übe regelmäßig Englisch, auch außerhalb des Kurses. Nutze Online-Ressourcen, englischsprachige Medien und Tandem-Partner, um deine Sprachkenntnisse zu verbessern."
+      },
+      {
+        "title": "Technical Reading and Writing",
+        "code": "PIB-EN2",
+        "semester": 2,
+        "ects": 2,
+        "description": "Fachspezifisches Englisch für technische Dokumentation",
+        "materials": [
+          "Technical Vocabulary",
+          "Reading Technical Documents",
+          "Writing Technical Reports",
+          "Documentation Standards",
+          "Technical Presentations"
+        ],
+        "tips": "Sammle und analysiere englischsprachige technische Dokumente aus deinem Fachgebiet. Die Auseinandersetzung mit authentischen Materialien ist sehr hilfreich."
+      },
+      {
+        "title": "Professional Presentations",
+        "code": "PIB-EN3",
+        "semester": 3,
+        "ects": 2,
+        "description": "Präsentationstechniken für den beruflichen Kontext",
+        "materials": [
+          "Presentation Structure",
+          "Visual Aids and Slide Design",
+          "Delivery Techniques",
+          "Handling Questions",
+          "Persuasive Speaking"
+        ],
+        "tips": "Übe Präsentationen vor Freunden oder nimm dich selbst auf Video auf. Feedback und Selbstreflexion sind entscheidend für die Verbesserung deiner Präsentationsfähigkeiten."
+      },
+      {
+        "title": "Wissenschaftliches Arbeiten",
+        "code": "PIB-WA",
+        "semester": 4,
+        "ects": 2,
+        "description": "Methoden und Techniken für wissenschaftliches Arbeiten",
+        "materials": [
+          "Literaturrecherche",
+          "Wissenschaftliches Schreiben",
+          "Zitieren und Referenzieren",
+          "Empirische Forschungsmethoden",
+          "Präsentation wissenschaftlicher Ergebnisse"
+        ],
+        "tips": "Beginne frühzeitig mit der Anwendung wissenschaftlicher Methoden in deinen Studienarbeiten. Die Fähigkeit, wissenschaftlich zu arbeiten, ist eine wichtige Grundlage für deine Abschlussarbeit."
+      }
+    ]
+  },
+  {
+    "category": "Wahlmodule",
+    "courses": [
+      {
+        "title": "Gehirn-Computer-Schnittstelle",
+        "code": "PIB-BCI",
+        "semester": 4,
+        "ects": 6,
+        "description": "Grundlagen und Anwendungen von Gehirn-Computer-Schnittstellen",
+        "materials": [
+          "Neurophysiologische Grundlagen",
+          "Signalverarbeitung und -analyse",
+          "Klassifikationsalgorithmen",
+          "BCI-Anwendungen",
+          "Ethische Aspekte"
+        ],
+        "tips": "Verfolge aktuelle Forschungsergebnisse in diesem schnell wachsenden Feld. Die Verbindung von Neurowissenschaften und Informatik bietet spannende Möglichkeiten."
+      },
+      {
+        "title": "IoT-Anwendungen",
+        "code": "PIB-IOTA",
+        "semester": 4,
+        "ects": 5,
+        "description": "Entwicklung von Anwendungen für das Internet der Dinge",
+        "materials": [
+          "IoT-Architekturen und -Protokolle",
+          "Sensorik und Aktorik",
+          "Datenerfassung und -verarbeitung",
+          "Cloud-Integration",
+          "IoT-Sicherheit"
+        ],
+        "tips": "Baue eigene IoT-Projekte mit günstigen Mikrocontrollern wie Arduino oder ESP32. Die praktische Erfahrung ist in diesem Bereich besonders wertvoll."
+      },
+      {
+        "title": "Microservices in industriellen Anwendungen",
+        "code": "PIB-MSIA",
+        "semester": 5,
+        "ects": 5,
+        "description": "Konzepte und Implementierung von Microservices für industrielle Anwendungen",
+        "materials": [
+          "Microservice-Architektur",
+          "Container-Technologien",
+          "Service-Orchestrierung",
+          "API-Design",
+          "Industrielle Anwendungsfälle"
+        ],
+        "tips": "Experimentiere mit Docker und Kubernetes, um praktische Erfahrungen mit Container-Technologien zu sammeln. Die Fähigkeit, Microservices zu entwickeln und zu betreiben, ist auf dem Arbeitsmarkt sehr gefragt."
+      },
+      {
+        "title": "Numerische Software",
+        "code": "PIB-NUMS",
+        "semester": 5,
+        "ects": 5,
+        "description": "Entwicklung und Anwendung numerischer Algorithmen und Software",
+        "materials": [
+          "Numerische Methoden",
+          "Wissenschaftliches Rechnen",
+          "Optimierungsalgorithmen",
+          "Numerische Bibliotheken",
+          "Hochleistungsrechnen"
+        ],
+        "tips": "Nutze Bibliotheken wie NumPy und SciPy in Python, um numerische Algorithmen zu implementieren und zu testen. Die Anwendung auf reale Probleme hilft, die Konzepte besser zu verstehen."
+      }
+    ]
+  },
+  {
+    "category": "Abschlussmodule",
+    "courses": [
+      {
+        "title": "Projektarbeit",
+        "code": "PIB-PA",
+        "semester": 4,
+        "ects": 5,
+        "description": "Praktische Anwendung der erlernten Fähigkeiten in einem Teamprojekt",
+        "materials": [
+          "Projektplanung und -management",
+          "Teamarbeit",
+          "Softwareentwicklung",
+          "Dokumentation",
+          "Präsentation"
+        ],
+        "tips": "Nutze diese Gelegenheit, um praktische Erfahrungen zu sammeln und dein Portfolio zu erweitern. Die Zusammenarbeit im Team ist eine wichtige Kompetenz für deine berufliche Zukunft."
+      },
+      {
+        "title": "Bachelor-Kolloquium",
+        "code": "PIB-BK",
+        "semester": 6,
+        "ects": 3,
+        "description": "Vorbereitung und Präsentation der Bachelor-Arbeit",
+        "materials": [
+          "Präsentationstechniken",
+          "Wissenschaftliche Diskussion",
+          "Verteidigung der eigenen Arbeit",
+          "Feedback-Verarbeitung"
+        ],
+        "tips": "Bereite dich gründlich auf die Präsentation vor und übe, deine Arbeit in der vorgegebenen Zeit klar und verständlich darzustellen. Die Fähigkeit, komplexe Inhalte prägnant zu präsentieren, ist eine wichtige Kompetenz."
+      },
+      {
+        "title": "Bachelor-Abschlussarbeit",
+        "code": "PIB-BT",
+        "semester": 6,
+        "ects": 12,
+        "description": "Selbstständige wissenschaftliche Bearbeitung eines Themas",
+        "materials": [
+          "Wissenschaftliches Arbeiten",
+          "Literaturrecherche",
+          "Methodisches Vorgehen",
+          "Wissenschaftliches Schreiben",
+          "Zeitmanagement"
+        ],
+        "tips": "Wähle ein Thema, das dich wirklich interessiert, und plane deine Zeit sorgfältig. Regelmäßige Gespräche mit deinem Betreuer können helfen, auf Kurs zu bleiben und Probleme frühzeitig zu erkennen."
+      },
+      {
+        "title": "Praxisphase",
+        "code": "PIB-PRA",
+        "semester": 6,
+        "ects": 15,
+        "description": "Praktische Anwendung der erlernten Fähigkeiten in einem Unternehmen",
+        "materials": [
+          "Berufliche Praxis",
+          "Anwendung theoretischer Kenntnisse",
+          "Teamarbeit im beruflichen Umfeld",
+          "Projektarbeit",
+          "Dokumentation und Reflexion"
+        ],
+        "tips": "Nutze die Praxisphase, um Kontakte zu knüpfen und potenzielle Arbeitgeber kennenzulernen. Die praktische Erfahrung und die Referenzen sind für deinen Berufseinstieg sehr wertvoll."
+      }
+    ]
+  }
+]
