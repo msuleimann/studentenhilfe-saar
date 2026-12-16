@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Studentenhilfe</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Studentenhilfe</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Startseite</a></li>
+                <li><a href="courses.html">Kurse</a></li>
+                <li><a href="contact.html" class="active">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h2>Kontaktiere uns</h2>
+            <p>Hast du Fragen oder Anregungen? Wir freuen uns, von dir zu hören!</p>
+        </section>
+
+        <section class="contact-container">
+            <div class="contact-info">
+                <h3>Kontaktinformationen</h3>
+                <p>Du kannst uns über das Formular kontaktieren oder direkt eine E-Mail senden.</p>
+                <div class="info-item">
+                    <h4>E-Mail</h4>
+                    <p>studentenhilfe@example.com</p>
+                </div>
+                <div class="info-item">
+                    <h4>Sprechzeiten</h4>
+                    <p>Montag - Freitag: 10:00 - 16:00 Uhr</p>
+                </div>
+                <div class="team-contact">
+                    <h4>Unser Team</h4>
+                    <ul>
+                        <li>M.Ata Suleiman - ata.suleiman@example.com</li>
+                        <li>Sherwan Diko - sherwan.diko@example.com</li>
+                        <li>Yahya Elshekh Selo - yahya.selo@example.com</li>
+                        <li>Mofadal Almanari - mofadal.almanari@example.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3>Kontaktformular</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">E-Mail</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Betreff</label>
+                        <select id="subject" name="subject">
+                            <option value="question">Frage zu einem Kurs</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="suggestion">Vorschlag für neuen Kurs</option>
+                            <option value="other">Sonstiges</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Nachricht</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="submit" class="btn submit-btn">Nachricht senden</button>
+                    </div>
+                </form>
+                
+                <div id="formConfirmation" class="confirmation-message">
+                    <h4>Vielen Dank für deine Nachricht!</h4>
+                    <p>Wir werden uns so schnell wie möglich bei dir melden.</p>
+                    <button class="btn" onclick="resetForm()">Neue Nachricht</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq">
+            <h3>Häufig gestellte Fragen</h3>
+            <div class="faq-item">
+                <h4>Wie kann ich zur Website beitragen?</h4>
+                <p>Wenn du Materialien oder Erklärungen beitragen möchtest, kontaktiere uns bitte über das Formular oben.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Sind die Materialien kostenlos?</h4>
+                <p>Ja, alle Lernmaterialien auf unserer Website sind kostenlos für Studenten verfügbar.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Kann ich Vorschläge für neue Kurse machen?</h4>
+                <p>Natürlich! Wir freuen uns über Vorschläge für neue Kurse. Nutze einfach das Kontaktformular.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Studentenhilfe - Ein Projekt von M.Ata Suleiman, Mofadal Almanari, Sherwan Diko und Yahya Elshekh Selo</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

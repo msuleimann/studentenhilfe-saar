@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurse - Studentenhilfe</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/htw-styles.css">
+    <meta name="description" content="Lernmaterialien und Kursinformationen für Studierende der HTW Saar und andere Hochschulen">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Studentenhilfe</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Startseite</a></li>
+                <li><a href="courses.html" class="active">Kurse</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h2>Verfügbare Kurse</h2>
+            <p>Hier findest du eine Übersicht aller Fächer, für die wir Lernmaterialien anbieten</p>
+            <div class="htw-info">
+                <h3>HTW Saar Kurse</h3>
+                <p>Wir haben jetzt auch Lernmaterialien für die Kurse des Studiengangs Praktische Informatik an der HTW Saar!</p>
+            </div>
+        </section>
+
+        <section class="filter-section">
+            <h3>Kurse filtern und suchen</h3>
+            <form id="filter-form" class="filter-form">
+                <div class="filter-group">
+                    <label for="category-filter">Fachbereich:</label>
+                    <select id="category-filter">
+                        <option value="">Alle Fachbereiche</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="semester-filter">Semester:</label>
+                    <select id="semester-filter">
+                        <option value="">Alle Semester</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="search-input">Suche:</label>
+                    <input type="text" id="search-input" placeholder="Nach Kursnamen oder Code suchen...">
+                </div>
+                <div class="filter-buttons">
+                    <button type="submit" class="filter-btn">Filtern</button>
+                    <button type="button" id="reset-filters" class="filter-btn reset-btn">Zurücksetzen</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Original Kurse -->
+        <section class="original-courses">
+            <h3>Unsere Grundkurse</h3>
+            <div class="course-list">
+                <div class="course-card">
+                    <h4>Programmierung Grundlagen</h4>
+                    <p>Einführung in die Programmierung mit Python und Java</p>
+                    <button class="details-btn" onclick="showCourseDetails('prog-basics')">Details anzeigen</button>
+                    <div id="prog-basics" class="course-details">
+                        <h5>Lernmaterialien</h5>
+                        <ul>
+                            <li>Grundlegende Programmierkonzepte</li>
+                            <li>Variablen und Datentypen</li>
+                            <li>Kontrollstrukturen</li>
+                            <li>Funktionen und Methoden</li>
+                        </ul>
+                        <h5>Lerntipps</h5>
+                        <p>Regelmäßiges Üben ist der Schlüssel zum Erfolg. Versuche, kleine Projekte zu erstellen, um das Gelernte anzuwenden.</p>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <h4>Datenstrukturen und Algorithmen</h4>
+                    <p>Effiziente Datenorganisation und algorithmisches Denken</p>
+                    <button class="details-btn" onclick="showCourseDetails('dsa')">Details anzeigen</button>
+                    <div id="dsa" class="course-details">
+                        <h5>Lernmaterialien</h5>
+                        <ul>
+                            <li>Arrays und verkettete Listen</li>
+                            <li>Stacks und Queues</li>
+                            <li>Bäume und Graphen</li>
+                            <li>Sortier- und Suchalgorithmen</li>
+                        </ul>
+                        <h5>Lerntipps</h5>
+                        <p>Visualisiere die Datenstrukturen und Algorithmen, um sie besser zu verstehen. Nutze Online-Tools zur Visualisierung.</p>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <h4>Lineare Algebra</h4>
+                    <p>Grundlagen der Vektorräume und linearen Abbildungen</p>
+                    <button class="details-btn" onclick="showCourseDetails('linear-algebra')">Details anzeigen</button>
+                    <div id="linear-algebra" class="course-details">
+                        <h5>Lernmaterialien</h5>
+                        <ul>
+                            <li>Vektoren und Matrizen</li>
+                            <li>Lineare Gleichungssysteme</li>
+                            <li>Eigenwerte und Eigenvektoren</li>
+                            <li>Anwendungen in der Informatik</li>
+                        </ul>
+                        <h5>Lerntipps</h5>
+                        <p>Übe regelmäßig das Lösen von Aufgaben und versuche, die geometrische Bedeutung zu verstehen.</p>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <h4>Analysis</h4>
+                    <p>Differential- und Integralrechnung</p>
+                    <button class="details-btn" onclick="showCourseDetails('calculus')">Details anzeigen</button>
+                    <div id="calculus" class="course-details">
+                        <h5>Lernmaterialien</h5>
+                        <ul>
+                            <li>Grenzwerte und Stetigkeit</li>
+                            <li>Differentialrechnung</li>
+                            <li>Integralrechnung</li>
+                            <li>Differentialgleichungen</li>
+                        </ul>
+                        <h5>Lerntipps</h5>
+                        <p>Konzentriere dich auf das Verständnis der Konzepte, nicht nur auf das Auswendiglernen von Formeln.</p>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <h4>Web-Entwicklung</h4>
+                    <p>HTML, CSS und JavaScript für moderne Webseiten</p>
+                    <button class="details-btn" onclick="showCourseDetails('web-dev')">Details anzeigen</button>
+                    <div id="web-dev" class="course-details">
+                        <h5>Lernmaterialien</h5>
+                        <ul>
+                            <li>HTML-Grundlagen und Semantik</li>
+                            <li>CSS-Styling und Responsive Design</li>
+                            <li>JavaScript-Grundlagen</li>
+                            <li>DOM-Manipulation</li>
+                        </ul>
+                        <h5>Lerntipps</h5>
+                        <p>Baue eigene Projekte und experimentiere mit verschiedenen Techniken. Online-Editoren wie CodePen können dabei helfen.</p>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <h4>Netzwerktechnik</h4>
+                    <p>Grundlagen der Computernetzwerke und Internetprotokolle</p>
+                    <button class="details-btn" onclick="showCourseDetails('networking')">Details anzeigen</button>
+                    <div id="networking" class="course-details">
+                        <h5>Lernmaterialien</h5>
+                        <ul>
+                            <li>OSI-Modell und TCP/IP</li>
+                            <li>Routing und Switching</li>
+                            <li>HTTP und HTTPS</li>
+                            <li>Netzwerksicherheit</li>
+                        </ul>
+                        <h5>Lerntipps</h5>
+                        <p>Nutze Netzwerk-Simulationstools, um praktische Erfahrungen zu sammeln.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="htw-courses-section">
+            <h3>HTW Saar Kurse nach Semester</h3>
+            <div class="courses-container">
+                <!-- Hier werden die HTW-Kurse dynamisch eingefügt -->
+                <div class="loading-indicator">Kurse werden geladen...</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Studentenhilfe - Ein Projekt von M.Ata Suleiman, Mofadal Almanari, Sherwan Diko und Yahya Elshekh Selo</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/htw_courses.js"></script>
+</body>
+</html>
