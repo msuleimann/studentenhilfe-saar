@@ -1,79 +1,53 @@
-# Studentenhilfe Saar Website - Dokumentation
+# Studentenhilfe Saar – Learning Platform for New Students
 
-## Projektübersicht
-Diese Website wurde im Rahmen des Fachs "Internet Technology" entwickelt. Sie dient als Plattform, um neuen Studenten zu helfen, schwierige Fächer besser zu verstehen, indem Lernmaterialien, Erklärungen und Lerntipps bereitgestellt werden.
+A responsive website that helps new students at **htw saar** understand difficult subjects through learning materials, explanations and study tips. Built as a team project for the course *Internet Technology*.
 
-## Projektteam
-- M.Ata Suleiman - Projektleiter & Frontend-Entwickler
-- Mofadal Almanari - Projektleiter & Content-Manager
-- Sherwan Diko - UI/UX Designer & Content-Manager
-- Yahya Elshekh Selo - Frontend-Entwickler & Tester
+**🔗 Live demo:** https://msuleimann.github.io/studentenhilfe-saar/
 
-## Technologien
-- HTML5 für die Struktur
-- CSS3 für das Styling
-- JavaScript für die Interaktivität
+![Home page](docs/screenshot-home.png)
 
-## Projektstruktur
+## Features
+
+- **Course overview** for the Applied Computer Science programme at htw saar, loaded from JSON data
+- **Filter and search** courses by department, semester or name
+- **Expandable course details** with learning materials and study tips
+- **Contact form** with input validation, confirmation message and reset
+- **FAQ section** and team presentation
+- **Fully responsive** layout for desktop, tablet and mobile
+
+![Course page with filters](docs/screenshot-courses.png)
+
+## Tech stack
+
+HTML5 · CSS3 · JavaScript (vanilla, no frameworks)
+
+## Project structure
+
 ```
-student-help-website/
-├── css/
-│   └── style.css
-├── images/
-│   └── hero-bg.svg
-├── js/
-│   └── main.js
+├── index.html          start page with project and team introduction
 ├── pages/
-│   ├── courses.html
-│   └── contact.html
-├── index.html
-└── README.md
+│   ├── courses.html    course overview with filter and search
+│   └── contact.html    contact form and FAQ
+├── css/                styles (layout, responsive design, team cards)
+├── js/
+│   ├── main.js         navigation, course details, form validation
+│   └── htw_courses.js  loads and filters the course data
+├── htw_courses.json    course data for Applied Computer Science
+└── images/             hero background and team photos
 ```
 
-## Seitenbeschreibungen
+## Run locally
 
-### Startseite (index.html)
-- Begrüßung und Einführung in die Website
-- Kurze Beschreibung des Projekts
-- Vorstellung der Teammitglieder
+No build step needed: open `index.html` in a browser, or serve the folder:
 
-### Kursseite (pages/courses.html)
-- Übersicht der verfügbaren Kurse nach Kategorien
-- Interaktive Elemente zum Anzeigen von Kursdetails
-- Lernmaterialien und Lerntipps für jeden Kurs
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
 
-### Kontaktseite (pages/contact.html)
-- Kontaktformular für Anfragen
-- Kontaktinformationen des Teams
-- FAQ-Bereich mit häufig gestellten Fragen
+## Team
 
-## Funktionalitäten
-
-### Navigation
-- Responsive Navigationsleiste für einfache Bewegung zwischen den Seiten
-- Aktive Seite wird in der Navigation hervorgehoben
-
-### Kursdetails
-- Interaktive "Details anzeigen"-Buttons zum Ein- und Ausblenden von Kursinformationen
-- Strukturierte Darstellung von Lernmaterialien und Lerntipps
-
-### Kontaktformular
-- Validierung der Eingabefelder
-- Bestätigungsnachricht nach dem Absenden
-- Option zum Zurücksetzen des Formulars
-
-## Responsive Design
-Die Website ist vollständig responsiv und passt sich verschiedenen Bildschirmgrößen an:
-- Desktop: Vollständige Ansicht mit mehrspaltigen Layouts
-- Tablet: Angepasste Layouts mit optimierter Darstellung
-- Mobil: Einspaltiges Layout mit angepasster Navigation
-
-## Installation und Ausführung
-1. Laden Sie alle Dateien herunter
-2. Öffnen Sie die Datei `index.html` in einem Webbrowser
-3. Navigieren Sie durch die Website über die Navigationsleiste
-
-## Zukünftige Erweiterungen
-- Backend-Integration für tatsächliche Formularverarbeitung
-- Benutzerkonten für personalisierte Lernempfehlungen
-- Erweiterung der Kursinhalte mit interaktiven Übungen
+- **M. Ata Suleiman** – project lead & frontend developer
+- Mofadal Almanari – project lead & content manager
+- Sherwan Diko – UI/UX designer & content manager
+- Yahya Elshekh Selo – frontend developer & tester
